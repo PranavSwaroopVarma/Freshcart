@@ -1,0 +1,480 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin:0%;
+}
+
+
+.message{
+    width:150px;
+    height:50px;
+    background-color:black;
+    color:white;
+    position:fixed;
+    bottom:100px;
+    right:20px;
+    z-index: 2;
+    text-align: center;
+    padding:15px;
+    font-weight: bold;
+    border-radius: 10px;
+    
+}
+
+
+
+.logo{
+    width:100%;
+    height:20vh;
+    background-color: white;
+    position:sticky;
+    top:0%;
+    z-index:1;
+    display:flex;
+    flex-wrap: wrap;
+   
+
+    
+    
+}
+.lo{
+    width:100%;
+    height:50%;
+    display:flex;
+    flex-wrap: wrap;
+    padding:20px 20px;   
+    
+}
+
+
+.lo img {
+    width:10%;
+    height:40px;
+    margin:10px;
+    
+    
+}
+.lo button{
+    width:10%;
+    height:40px;
+    text-align: center;
+    padding: 20px auto;
+    margin-top:14px;
+    
+    
+}
+.lo form{
+    width:65%;
+    display:flex;
+    flex-wrap:wrap;
+    margin: auto;
+    
+    
+    
+    
+}
+
+.lo form select{
+    width:200px;
+    height:40px;
+    padding:10px;
+    margin-right: 5px;
+    border-radius: 5px;
+    
+}
+.lo form input{
+    width:65%;
+    padding:10px;
+    margin-bottom: auto;
+    border-radius: 5px;
+    
+}
+.lo form  i{
+    width:5%;
+    border:1px solid silver;
+    border-radius: 5px;
+    text-align: center;
+    padding:10px 0px;
+    margin:0%;
+    margin-bottom: auto;
+}
+.i{
+    width:10%;
+    padding:25px 15px;
+    margin:auto ;
+       
+}
+.i i{
+    padding:10px;
+}
+
+
+.go{
+    width:100%;
+    height:40%;
+    background-color:green;
+    color: white;
+    padding:10px 50px;
+    display:flex;
+    flex-wrap: wrap;
+    
+    
+}
+.go nav{
+    width:90%;
+    margin:0%;
+    
+
+    
+}
+.go nav button{
+    width:10%;
+    height:40px;
+    background-color:green;
+    color: white;
+    border:none;
+    border-radius: 5px;
+    
+    
+  
+    
+
+}
+ 
+
+
+
+
+
+.content{
+    width:80%;
+    height:75vh;
+    margin:10px auto;
+    background-image: url('assets/banner.jpg');
+    background-position: center;
+    background-size: cover;
+    text-align: start;
+    padding: 100px 90px;
+    
+
+}
+.content p{
+    background-color:yellow;
+    width:20%;
+}
+.content h1{
+    width:40%;
+    font-weight: 900;
+    font-size: 50px;
+}
+.content p1{
+    font-size: 20px;
+    color:rgb(159, 158, 158);
+    
+}
+.content  button{
+    width:10%;
+    height:40px;
+    margin-top: 15px;
+    background-color: rgb(0, 0, 30);
+    color:white;
+    font-weight: bold;
+    
+}
+.categories{
+    width:80%;
+    margin: 20px auto;
+    
+    display:flex;
+    flex-wrap: wrap;   
+    padding: 20px;
+    
+    
+}
+.categories h2{
+    width:100%;
+    text-align:start;
+}
+
+.category{
+    width:25%;
+    padding:20px 0px 0px 20px;
+    text-align: center;
+    
+    
+    
+
+}
+.category figure{
+    box-shadow: 1px 1px 5px 2px lightgray;
+    border-radius: 10px;
+    height:100%;
+    width:100%;
+    padding:20px ;
+    padding-bottom: 5px;
+    margin: auto;
+    
+   
+
+}
+.banners{
+    width:80%;
+    height:50%;
+    margin:auto;
+
+    padding: 10px 20px;
+   
+    display:flex;
+    
+    
+}
+.banner1{
+    width:50%;
+    height:60%;
+    background-image: url('assets/slider1');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin:20px;
+    padding:30px;
+}
+.banner2{
+    width:50%;
+    height:60%;
+    background-image: url('assets/slider2');
+    background-position: center;
+    background-size: cover;
+    margin:20px;
+    padding:30px;
+    
+}
+
+.banner1 h2,.banner2 h2{
+    font-size: 30px;
+}
+.banner1 p,.banner2 p{
+    color: rgb(150, 149, 149);
+    font-weight: 500;
+}
+.banner1 button,.banner2 button {
+    width:20%;
+    height:40px;
+    background-color: black;
+    color:white;
+    border-radius: 10px;
+}
+
+.products{
+    width:80%;
+    display:flex;
+    flex-wrap: wrap;
+    margin: 20px auto;
+    padding:10px;
+
+}
+.products h2{
+    width:100%;
+}
+.product{
+    width:20%;
+    padding:10px;
+    margin:0px;
+    font-family: 'Times New Roman', Times, serif;
+    display:flex;
+    flex-wrap: wrap;
+    
+    
+
+}
+.product figure {
+    box-shadow: 1px 1px 5px 2px lightgray;
+    border-radius: 10px;
+    width:100%;
+    height:100%;
+    padding:0px 10px 0px 10px;
+    margin:auto;
+    
+    
+}
+.product img{
+    width:100%;
+    padding:5px;
+    
+}
+.product figcaption{
+    width:100%;
+
+    padding: 10px 0px; 
+    
+    
+}
+.product figcaption p,h4,span{
+    margin:0%;
+    padding:10px 0px;
+}
+.product figcaption p{
+    color:silver
+}
+
+.product  button{
+    background-color: green;
+    color:white;
+    width:40%;
+    height:30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;  
+    text-align: center; 
+    border-radius: 5px; 
+}  
+.product,.action{
+    display:black;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    
+}
+
+
+.sells{
+    width:80%;
+    margin:auto;
+    display:flex;
+    flex-wrap: wrap;
+    padding:20px;
+    
+}  
+.sells h2{
+    width:100%;
+}
+.sell{
+    width:25%;
+    padding:20px;
+    width:10px 0px;
+    font-family:'Times New Roman', Times, serif;
+   
+    
+}
+.sell div{
+    width:100%;
+    height:100%;
+    color:white;
+    background-image: url('assets/banner3.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    
+     
+}
+.sell div h2{
+    padding:10px;
+    margin:0%;
+}
+.sell div p{
+    padding:10px;
+    margin:0%;
+}
+
+.sell div button{
+    width:50%;
+    height:40px;
+    margin:10px;
+
+}
+.sell figure{
+    box-shadow: 1px 1px 5px 2px lightgray;
+    border-radius: 10px;
+    height:100%;
+    width:100%;
+    padding:20px;
+    margin:0%;
+}
+.sell img{
+    width:100%;
+}
+.sell button{
+    padding:20px 20px 30px 20px;
+    width:100%;
+    height:50px;
+    margin:10px 0px;
+    text-align: center;
+    background-color: green;
+    color:white;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+    font-size: 14px;
+    border-radius: 5px;
+    
+
+    
+}
+.iphone{
+    width:80%;
+    margin:auto;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-top:1px solid silver;
+    border-bottom:1px solid silver;
+    
+    
+}
+.phone{
+    padding:20px 20px 80px 70px;
+    text-align:start ;
+    
+    
+}
+.phone button{
+    margin-top:10px;
+   
+}
+.phone form {
+    padding:20px 0px 40px;
+    text-align: start;
+    
+    
+}
+.phone form input {
+    width:70%;
+    height:50px;
+}
+.phone form button {
+    width:25%;
+    height:50px;
+    background-color: green;
+    color:white;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 700;
+    
+}
+.phone p {
+    width:100%;
+    color:silver
+}
+
+.icons{
+    width:80%;
+    margin:20px auto;
+    display:flex;
+    flex-wrap: wrap;
+}
+.icon{
+    width:25%;
+    padding:30px;
+    height:100%;
+    
+}
+footer{
+    width:100%;
+    text-align: center;
+    padding:20px;
+    background-color: rgb(220, 218, 218);
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    
+}
